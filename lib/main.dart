@@ -1,7 +1,12 @@
 import 'package:flutter/material.dart';
 import 'package:tipped_cow/homepage.dart';
 
-void main() {
+void main() async {
+// ...
+
+  // await Firebase.initializeApp(
+  //   options: DefaultFirebaseOptions.currentPlatform,
+  // );
   runApp(const TippedCowApp());
 }
 
