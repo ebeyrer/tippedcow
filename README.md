@@ -39,6 +39,7 @@ Requirements: Flutter and an iOS or Android device or emulator. The web build is
 ```bash
 flutter pub get
 flutter run
+flutter test   # smoke test: the app starts on the home screen
 ```
 
 Tap **+** to select a photo from the gallery.
