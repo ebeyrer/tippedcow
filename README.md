@@ -1,5 +1,7 @@
 # Tipped Cow
 
+[![CI](https://github.com/ebeyrer/tippedcow/actions/workflows/ci.yml/badge.svg)](https://github.com/ebeyrer/tippedcow/actions/workflows/ci.yml)
+
 The first spike for a 5-day take-home challenge: a Flutter app that decides if a photo is "tippable", that is, if there is a cow in it. It tests the plan of running a stock object detection model on the phone.
 
 **The finished app is [Cow Spotter](https://github.com/ebeyrer/frontier_trial).** It replaced the stock model with a custom model that I trained. This repo stays public because it shows where the project started.
